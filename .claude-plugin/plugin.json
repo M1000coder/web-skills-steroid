@@ -1,0 +1,11 @@
+{
+  "name": "web-skills-steroid",
+  "version": "1.0.0",
+  "description": "Build faster, accessible websites with ten skills for UI, performance, forms and responsive polish.",
+  "author": {
+    "name": "M1000coder"
+  },
+  "skills": "./skills/",
+  "agents": "./.claude/agents/",
+  "commands": "./.claude/commands/"
+}
